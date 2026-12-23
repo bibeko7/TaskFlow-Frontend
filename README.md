@@ -278,20 +278,23 @@ Open the frontend URL in your browser to use TaskFlow.
 
 ## 7. Screenshots and Project Demonstration
 
-Application screenshots can be stored inside a folder named `screenshots`.
+Application screenshots are stored in the `screenshots` folder.
 
-### Registration Page
+### Dashboard
 
-![Registration Page](screenshots/register.png)
+![TaskFlow Dashboard](screenshots/dashboard.png)
 
 ### Login Page
 
-![Login Page](screenshots/login.png)
+![TaskFlow Login](screenshots/login.png)
 
+### Registration Page
+
+Add `register.png` to the screenshots folder to display the registration page.
 
 ### Task Management
 
-![Task Management](screenshots/tasks.png)
+Add `tasks.png` to the screenshots folder to display the task management page.
 
 
 ## 8. AI Development Experience – Using Code0
